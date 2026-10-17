@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "TeXter 2025"
+rootProject.name = "TeXter2025"
 include(":app")
- 
