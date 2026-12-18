@@ -10,6 +10,26 @@
 
 ## Current Development
 
+### [2026-12-18] Process: establish Git backup and recovery workflow
+
+**Package**: Repository backup process (documentation only; no app release tag)
+
+**Commit**: `77a50b69b89bda038a3d8df5610ccbf41c2c39f4`
+
+**Affected area**: Git backup, changelog, version tags, and rollback procedure
+
+**Changes**:
+- Added `docs/GIT_BACKUP_WORKFLOW.md` with preflight, validation, commit/push verification, tagging, changelog, and rollback steps.
+- Documented that Manus does not perform automatic GitHub backups between sessions; each implementation requires an explicit verified commit and push.
+
+**Validation**:
+- `git diff --check` passed for the workflow documentation commit.
+- Android tests and builds were not run because no app code or build configuration changed.
+
+**Known limitations**:
+- No GitHub Actions workflow, branch protection, or cross-session commit/push automation was configured.
+- The restored repository contains the GitHub baseline only; local package 2.5.2 sources were not recovered.
+
 ### [2026-06-04] Fix: allow opened-note content area to fully extend with always-show memo
 
 **Type**: Editor Layout / Edge-to-Edge Fix
